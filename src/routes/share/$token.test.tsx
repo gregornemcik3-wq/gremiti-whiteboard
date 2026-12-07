@@ -129,7 +129,7 @@ test("a dead token gets the generic page — no drawing name, no sign-in gate", 
     ),
   ).toBeDefined()
   // Same anchor-as-button pattern the dead invite page uses.
-  const goHome = screen.getByRole("button", { name: "Go to Excaliself" })
+  const goHome = screen.getByRole("button", { name: "Go to GREMITI" })
   expect(goHome.getAttribute("href")).toBe("/")
   // Nothing leaks about whether a drawing exists, and a dead token never
   // offers the gate — signing in could never revive it.
@@ -141,7 +141,7 @@ test("the dead page is branded — mark, illustration panel, always light", asyn
   window.localStorage.setItem("theme", "dark")
   document.documentElement.classList.add("dark")
   const { container } = await renderShare(DEAD)
-  expect(container.querySelector('svg[viewBox="0 0 22 25"]')).not.toBeNull()
+  expect(container.querySelector('svg[viewBox="0 0 24 24"]')).not.toBeNull()
   expect(container.querySelector("[data-auth-panel]")).not.toBeNull()
   expect(document.documentElement.classList.contains("dark")).toBe(false)
   window.localStorage.clear()

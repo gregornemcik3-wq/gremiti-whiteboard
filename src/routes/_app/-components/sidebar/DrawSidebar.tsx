@@ -97,8 +97,8 @@ export function DrawSidebar({ user }: { user: SidebarUser }) {
               className="-mx-1 -my-0.5 flex items-center gap-2.5 rounded-md px-1 py-0.5 focus-visible:bg-sidebar-accent focus-visible:outline-none"
             >
               <Mark className="h-5 w-auto shrink-0 text-iris" />
-              <span className="text-sm font-semibold tracking-[-0.01em] text-foreground">
-                Excaliself
+              <span className="text-sm font-extrabold tracking-[0.08em] text-foreground">
+                GREMITI
               </span>
             </Link>
             <SidebarToggle />

@@ -22,7 +22,7 @@ export const SYSTEM_DARK_QUERY = "(prefers-color-scheme: dark)"
 // Browser-chrome tints for the theme-color meta: the --background tokens
 // from styles.css (the Etched chrome, light / dark).
 export const THEME_COLORS: Record<ThemePreference, string> = {
-  light: "#ebebee",
+  light: "#edebe8",
   dark: "#131316",
 }
 

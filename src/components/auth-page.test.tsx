@@ -22,7 +22,7 @@ test("the identity mark renders above the title — the E tile is gone", () => {
   const { container } = renderShell()
   expect(screen.queryByText("E")).toBeNull()
   const heading = screen.getByRole("heading", { name: "Welcome back" })
-  const mark = container.querySelector('svg[viewBox="0 0 22 25"]')
+  const mark = container.querySelector('svg[viewBox="0 0 24 24"]')
   expect(mark).not.toBeNull()
   expect(
     // biome-ignore lint/style/noNonNullAssertion: asserted non-null above

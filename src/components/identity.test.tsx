@@ -17,7 +17,7 @@ test.each([
   ["Lockup", <Lockup key="lockup" />],
 ])("%s recolors via currentColor — no hardcoded fills", (_name, element) => {
   const svg = renderSvg(element)
-  const paths = svg.querySelectorAll("path")
+  const paths = svg.querySelectorAll("path, text")
   expect(paths.length).toBeGreaterThan(0)
   for (const path of paths) {
     expect(path.getAttribute("fill")).toBe("currentColor")
